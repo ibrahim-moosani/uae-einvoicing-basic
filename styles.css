@@ -232,3 +232,12 @@ a.plain{font-weight:600;text-decoration:none}
   .side .navs{scrollbar-width:none}
   .side .navs::-webkit-scrollbar{display:none}
 }
+
+/* Sign-in page */
+.auth .side{display:none}
+.login{width:min(420px,100%);margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.login .todo{width:100%;background:none;border-width:1px 0 0;font:inherit;text-align:start;cursor:pointer}
+.login .todo:hover{background:var(--subtle)}
+.who{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side .nav a{min-height:36px}
+.stack>.btn.primary{justify-content:center}

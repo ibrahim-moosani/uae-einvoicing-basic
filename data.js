@@ -39,7 +39,7 @@ window.SEED = {
   emps: [
     { id: 'e1', name: 'Ahmed R.', job: 'Accountant', basic: 6000, allow: 2500, iban: 'AE000000000000000000001', joined: '2023-03-01', visa: '2028-02-10' },
     { id: 'e2', name: 'Priya S.', job: 'Sales executive', basic: 4500, allow: 2000, iban: 'AE000000000000000000002', joined: '2024-06-15', visa: '2027-01-20' },
-    { id: 'e3', name: 'Rafiq M.', job: 'Store keeper', basic: 3000, allow: 1000, iban: 'AE000000000000000000003', joined: '2022-09-01', visa: '2028-08-05' },
+    { id: 'e3', name: 'Rafiq M.', job: 'Store keeper', basic: 3000, allow: 1000, iban: 'AE000000000000000000003', joined: '2020-02-01', visa: '2028-08-05' },
     { id: 'e4', name: 'Grace L.', job: 'Admin assistant', basic: 3500, allow: 1500, iban: 'AE000000000000000000004', joined: '2025-01-10', visa: '2027-12-30' }
   ],
   leave: [
@@ -52,5 +52,20 @@ window.SEED = {
     { emp: 'e3', name: 'Rafiq M.', job: 'Store keeper', basic: 3000, allow: 1000, add: 0, ded: 0, iban: 'AE000000000000000000003' },
     { emp: 'e4', name: 'Grace L.', job: 'Admin assistant', basic: 3500, allow: 1500, add: 0, ded: 0, iban: 'AE000000000000000000004' }
   ] }],
-  adj: {}
+  adj: {},
+  // v = VAT: 5 = 5%, 0 = zero-rated, E = exempt
+  products: [
+    { id: 'p1', name: 'Office chair', price: 420, v: '5' }, { id: 'p2', name: 'Meeting table', price: 1200, v: '5' }, { id: 'p3', name: 'A4 paper, box of 5', price: 90, v: '5' },
+    { id: 'p4', name: 'Printer toner', price: 220, v: '5' }, { id: 'p5', name: 'Filing cabinet', price: 700, v: '5' }, { id: 'p6', name: 'Desk lamp', price: 150, v: '5' }
+  ],
+  quotes: [
+    { no: 'QT-0001', kind: 'QT', cust: 'c4', date: '2026-11-25', due: '2026-12-09', lines: [{ d: 'Desk lamp', q: 20, p: 150, v: '5' }], status: 'Sent' },
+    { no: 'QT-0002', kind: 'QT', cust: 'c2', date: '2026-12-16', due: '2026-12-30', lines: [{ d: 'Office chair', q: 12, p: 420, v: '5' }, { d: 'Meeting table', q: 2, p: 1200, v: '5' }], status: 'Accepted' },
+    { no: 'QT-0003', kind: 'QT', cust: 'c1', date: '2026-12-22', due: '2027-01-05', lines: [{ d: 'Filing cabinet', q: 6, p: 700, v: '5' }], status: 'Sent' }
+  ],
+  users: [
+    { id: 'u1', name: 'Fatima K.', email: 'fatima@alnoor.example', role: 'Owner', active: true }, { id: 'u2', name: 'Ahmed R.', email: 'ahmed@alnoor.example', role: 'Accountant', active: true },
+    { id: 'u3', name: 'Priya S.', email: 'priya@alnoor.example', role: 'Sales', active: true }, { id: 'u4', name: 'Grace L.', email: 'grace@alnoor.example', role: 'HR', active: true }
+  ],
+  settlements: []
 };
